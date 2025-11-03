@@ -1,1 +1,2 @@
 Hello Git class!
+This is my second line for the demo
